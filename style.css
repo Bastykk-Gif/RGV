@@ -61,3 +61,5 @@ main>.two>.lot{border:2px solid var(--mist)}
 details{background:var(--mist);padding:16px 20px;margin-bottom:10px;max-width:760px}summary{cursor:pointer;font-weight:700}
 .contact{background:var(--red);color:#fff}.contact .wrap{padding-top:52px;padding-bottom:60px}.contact h2{margin-top:0}
 footer{background:var(--ink);color:#fff;font-size:15px}footer a{color:#fff}footer .wrap{padding-top:30px;padding-bottom:40px}
+
+.video{clip-path:none;margin-bottom:12px}
