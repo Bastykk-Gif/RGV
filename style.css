@@ -131,3 +131,29 @@ a.btn{font-size:1.15rem;padding:18px 14px;text-align:center}
 footer{font-size:25px}summary{font-size:1.7rem}
 }
 @media(max-width:360px){main{overflow-wrap:anywhere}.who-card>*{min-width:0}.tel a{font-size:7vw}.who{font-size:6.8vw!important}}
+@media (max-width:799px) and (orientation:portrait),(pointer:coarse) and (max-aspect-ratio:5/8){
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-size:6.2vw;line-height:1.35}
+.wrap,header .wrap{max-width:none;padding-left:4vw;padding-right:4vw}
+main p,main .wrap>p,main .wrap>ul:not(.shelf),main>div>h1+p,main .lot,.lot,main ol.steps,main details,.intro{max-width:none}
+header .wrap{gap:3vw}header .logo img{width:72vw}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:3vw;width:100%;font-size:4.3vw}
+nav a,nav a.alt,nav a.cta{display:flex;align-items:center;justify-content:center;min-height:14vw;padding:2vw;line-height:1.25}
+nav a:nth-child(3),nav a.cta{grid-column:1/-1}
+h2{font-size:6.6vw;line-height:1.25}h3,h3.mid{font-size:5.4vw}.band h1{font-size:7.4vw}
+.hero .big{width:100%;max-width:none;height:auto}
+.player{flex-direction:column;gap:4vw}.player .perso{width:30vw}
+.who,.hero .who{font-size:7.6vw!important}.hero .role{font-size:5.4vw}.hero h1,.hero .player h1{font-size:6vw;max-width:none}
+.actions{flex-direction:column;align-items:stretch;gap:4vw}
+a.btn{font-size:4.6vw;padding:4.5vw 3vw;text-align:center}
+.shelf{grid-template-columns:1fr;gap:5vw}.shelf a{font-size:5.6vw}.shelf svg{width:34vw;height:26vw}
+.gallery.mini figure{width:calc(50% - 11px)}.gallery.mini.cards figure{width:calc(50% - 11px)}
+.who-card,.two{grid-template-columns:1fr}.tel a{font-size:8vw}.who-card img,.who-card figure{width:100%;max-width:none}
+.lot figcaption{padding:3vw;font-size:5vw;text-align:center}
+.lot dl{display:grid;grid-template-columns:1fr 1fr;gap:2.5vw;padding:3vw}
+.lot dl div{display:flex;align-items:center;justify-content:center;text-align:center;padding:3vw 1vw;border:2px solid #ffffff40}
+.lot dl dt{font-size:4.1vw}.lot dl dd{display:none}
+.steps li{padding-left:18vw}.steps li::before{width:13vw;height:13vw;font-size:5.5vw}
+figcaption,.gallery figcaption{font-size:4.6vw}
+footer{font-size:5vw}summary{font-size:5.8vw}
+}
