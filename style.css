@@ -166,3 +166,8 @@ main .wrap .lot,.lot{max-width:860px!important}
 .lot dl dd{font-size:23px;line-height:1.15}
 }
 @media (pointer:coarse) and (max-aspect-ratio:5/8){main .wrap .lot,.lot{max-width:none!important}}
+@media (min-width:800px) and (min-aspect-ratio:5/8){
+.gallery.mini{gap:28px}
+.gallery.mini figure,.gallery.mini.cards figure{width:calc(33.333% - 19px)}
+.gallery.mini figure:first-child:nth-last-child(-n+2),.gallery.mini figure:first-child:nth-last-child(-n+2)~figure{width:calc(46% - 14px)}
+}
