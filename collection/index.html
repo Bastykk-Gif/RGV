@@ -13,6 +13,17 @@
 (function(){
   const donnees = fetch('data.json', {cache:'no-cache'}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); });
   const refus = ()=>Promise.reject(new Error('Vitrine en lecture seule'));
+  // La copie de secours ne contient pas meta/subcats : on le reconstitue d'après les fiches.
+  const sousCategories = d=>{
+    const r = {};
+    (d.catalog||[]).forEach(x=>{ if(!x.type || !x.sousCat) return; const l = r[x.type] = r[x.type] || []; if(!l.includes(x.sousCat)) l.push(x.sousCat); });
+    return r;
+  };
+  const listeSubcats = {
+    get:()=>donnees.then(d=>({exists:true, data:()=>sousCategories(d)})),
+    onSnapshot:(ok, ko)=>{ donnees.then(d=>ok({exists:true, data:()=>sousCategories(d)})).catch(ko); return ()=>{}; },
+    set:refus, update:refus, delete:refus
+  };
   function requete(nom, filtres){
     const lire = d=>{
       const docs = (d[nom]||[]).filter(x=>filtres.every(f=>x[f[0]]===f[1]))
@@ -23,7 +34,7 @@
       where:(champ, op, val)=>requete(nom, filtres.concat([[champ, val]])),
       onSnapshot:(ok, ko)=>{ donnees.then(d=>ok(lire(d))).catch(ko); return ()=>{}; },
       get:()=>donnees.then(lire),
-      doc:()=>({get:()=>Promise.resolve({exists:false, data:()=>({})}),
+      doc:id=>(nom==='meta' && id==='subcats') ? listeSubcats : ({get:()=>Promise.resolve({exists:false, data:()=>({})}),
         onSnapshot:ok=>{ ok({exists:false, data:()=>({})}); return ()=>{}; },
         set:refus, update:refus, delete:refus})
     };
