@@ -1,11 +1,11 @@
 # RetroGamesValue
 
-> RetroGamesValue est le site d'Olivier Chevreux, expert et consultant en estimation de jeux vidéo rétro et de produits pop culture : consoles, jeux, cartes Pokémon, Lego, figurines. Le premier contact se fait par téléphone, WhatsApp ou e-mail, avec des photos des objets. Il remet une estimation sous forme de tableau (valeur basse, valeur haute, prix de réserve conseillé) et peut prendre en charge une vente aux enchères.
+> RetroGamesValue est le site d'Olivier Chevreux, expert et consultant depuis 2022 en estimation de jeux vidéo rétro et de produits Pop Culture : consoles, jeux, cartes à collectionner (TCG, Pokémon), Lego, figurines. Le premier contact se fait par téléphone, WhatsApp ou e-mail, avec des photos des objets. Il remet une estimation sous forme de tableau (valeur basse, valeur haute, prix de réserve conseillé) et peut prendre en charge une vente aux enchères.
 
 ## Pages
 - [Estimation de jeux vidéo et de consoles](https://retrogamesvalue.com/estimation-jeux-video-consoles.html)
 - [Estimation de cartes Pokémon et TCG](https://retrogamesvalue.com/estimation-cartes-pokemon.html)
-- [Estimation de Lego, figurines et pop culture](https://retrogamesvalue.com/estimation-lego-figurines.html)
+- [Estimation de Lego, figurines et Pop Culture](https://retrogamesvalue.com/estimation-lego-figurines.html)
 - [Méthode d'estimation](https://retrogamesvalue.com/methode.html)
 - [Questions fréquentes](https://retrogamesvalue.com/faq.html)
 - [Références](https://retrogamesvalue.com/references.html)
@@ -18,7 +18,7 @@ Olivier Chevreux, 06 99 71 96 44, Olivier@RetroGamesValue.com
 - [Home](https://retrogamesvalue.com/en/)
 - [Video game and console appraisals](https://retrogamesvalue.com/en/video-games-consoles-appraisal.html)
 - [Pokémon and TCG card appraisals](https://retrogamesvalue.com/en/pokemon-card-appraisal.html)
-- [Lego, figure and pop culture appraisals](https://retrogamesvalue.com/en/lego-figures-appraisal.html)
+- [Lego, figure and Pop Culture appraisals](https://retrogamesvalue.com/en/lego-figures-appraisal.html)
 - [Appraisal method](https://retrogamesvalue.com/en/method.html)
 - [FAQ](https://retrogamesvalue.com/en/faq.html)
 - [References](https://retrogamesvalue.com/en/references.html)

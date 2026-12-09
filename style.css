@@ -179,3 +179,20 @@ nav .br{display:none}
 .hero .role{margin-bottom:6px}.hero .passion{margin:0 auto 22px;max-width:none;color:#fff}.hero .passion a{color:var(--cyan);text-decoration:underline}
 
 header{position:relative}header>.lang{position:absolute;top:8px;right:10px;line-height:0;padding:0;border:2px solid #fff;box-shadow:2px 2px 0 #000;z-index:2}header>.lang svg{display:block}header>.wrap,.home header>.wrap{padding-top:44px}
+
+/* Desktop : colonnes de texte plus larges, moins de retours à la ligne */
+@media(min-width:1000px){
+.wrap{max-width:1240px}
+p,li{max-width:none}
+main .wrap>p,main .wrap>ul:not(.shelf),main>div>h1+p{max-width:1020px}
+main .wrap>h2,main .wrap>h3{max-width:none}
+details{max-width:1020px}
+.steps{max-width:960px}
+.lot,.two:has(.lot){max-width:960px}
+.photo{max-width:960px}
+.intro>div>p,.intro p{max-width:1020px}
+.hero h1{max-width:1120px}.hero .player h1{max-width:1020px}
+.band .wrap>p{max-width:1020px}
+.faq-page{max-width:1020px!important}
+.two:not(:has(.lot)){grid-template-columns:1.5fr 1fr}
+}
